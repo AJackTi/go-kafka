@@ -20,9 +20,9 @@ concurrency:
 
 env:
   GOTOOLCHAIN: local
-  # Keep CI pinned to the patched Go 1.26.11 toolchain required by go.mod and
+  # Keep CI pinned to the patched Go 1.26.12 toolchain required by go.mod and
   # the security gate.
-  GO_VERSION: 1.26.11
+  GO_VERSION: 1.26.12
   GOLANGCI_LINT_VERSION: v2.12.2
 
 jobs:
@@ -146,7 +146,7 @@ jobs:
           persist-credentials: false
 
       - name: Lint YAML
-        uses: reviewdog/action-yamllint@020fba38ce9fed550c704d933aeeb7d6360f7d47  # v1
+        uses: reviewdog/action-yamllint@c2f70e76ff679ce6e071b134b5f4979678951fad  # v1
         with:
           reporter: local
           filter_mode: nofilter
